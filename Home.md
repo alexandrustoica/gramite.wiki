@@ -32,3 +32,17 @@ isRegular(rule) = true <=>
 [2] rule := <NonTerminal> -> <NonTerminal>
 [3] rule := <NonTerminal> -> ∂ where <NonTerminal> := startSymbol
 ```
+
+```
+To Grammar
+S -> aA <=> S -> A : a
+s -> a <=> S -> W0 : a, where W0 is final state
+S -> ∂ <=> S -> S : ∂, where S is final state 
+```
+
+```
+To Automaton
+S -> A : a <=> S -> aA
+s -> W0 : a <=> S -> a, where W0 is final state
+S -> S: ∂ <=> S -> ∂ where S is final state 
+```
