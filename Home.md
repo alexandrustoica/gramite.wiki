@@ -29,7 +29,7 @@ Finite Automaton
 isRegular(grammar) = true <=> for each rule in grammar isRegular(rule) = true, ∀ grammar ∈ Grammar
 isRegular(rule) = true <=> 
 [1] rule := <NonTerminal> -> <Terminal><NonTerminal>
-[2] rule := <NonTerminal> -> <NonTerminal>
+[2] rule := <NonTerminal> -> <Terminal>
 [3] rule := <NonTerminal> -> ∂ where <NonTerminal> := startSymbol
 ```
 
